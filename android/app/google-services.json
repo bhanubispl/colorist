@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "570790146637",
+    "project_id": "coloristui",
+    "storage_bucket": "coloristui.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:570790146637:android:807ce44eaae3af8d75a204",
+        "android_client_info": {
+          "package_name": "com.example.colorist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCm_CUX3jG3rkiBEhJkHEc71VzXPZpe4w8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
